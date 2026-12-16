@@ -39,5 +39,8 @@
 |   9 |      -6.049|     1.863|     3.218|
 
 # 5. **Foto final de PyMOL**
+## Complejo de BmorOR7 con bombykol. 
 ![Acoplamiento de bombykol en BmorOR7](complejo_bombykol.png)
+
+## Complejo de BmorOR7 con bombykal. 
 ![Acoplamiento de bombykal en BmorOR7](complejo_bombykal.png)
