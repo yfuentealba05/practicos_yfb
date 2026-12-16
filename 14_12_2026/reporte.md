@@ -2,7 +2,7 @@
     Se analizó mediante acoplamiento molecular (docking) la unión entre el receptor olfativo BmorOR7 y dos ligandos feromonales: bombykol y bombykal.
 
 2. **¿Qué hace el receptor?**
-    BmorOR7 es una proteína receptora de odorantes que se encuentra en la polilla de la seda (*Bombyx mori*). Su función es detectar señales químicas volátiles en el ambiente; en concreto, detectan feromonas sexuales.
+    BmorOR7 es una proteína receptora de odorantes que se encuentra en la polilla de la seda (*Bombyx mori*). Su función es detectar señales químicas volátiles en el ambiente; en concreto, detectan feromonas sexuales. Se encuentra específicamente en las antenas de la polilla, dentro de la membrana plasmática de las neutronas sensoriales olfativas alojadas en unas estructuras microscópicas llamadas sensilas olfativas. 
 
 3. **¿Qué encontró?**
     Utilizando ADT y AutoDock Vina se determinó que ambos ligandos poseen casi la misma afinidad con la molécula, con tan solo una diferencia de 0.002 kcal/mol entre el bombykol (-6.803) y el bombykal (-6.801).
