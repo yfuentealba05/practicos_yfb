@@ -1,16 +1,16 @@
-1. **¿Qué se estudió?**
+# 1. **¿Qué se estudió?**
     Se analizó mediante acoplamiento molecular (docking) la unión entre el receptor olfativo BmorOR7 y dos ligandos feromonales: bombykol y bombykal.
 
-2. **¿Qué hace el receptor?**
+# 2. **¿Qué hace el receptor?**
     BmorOR7 es una proteína receptora de odorantes que se encuentra en la polilla de la seda (*Bombyx mori*). Su función es detectar señales químicas volátiles en el ambiente; en concreto, detectan feromonas sexuales. Se encuentra específicamente en las antenas de la polilla, dentro de la membrana plasmática de las neutronas sensoriales olfativas alojadas en unas estructuras microscópicas llamadas sensilas olfativas. 
 
-3. **¿Qué encontró?**
+# 3. **¿Qué encontró?**
     Utilizando ADT y AutoDock Vina se determinó que ambos ligandos poseen casi la misma afinidad con la molécula, con tan solo una diferencia de 0.002 kcal/mol entre el bombykol (-6.803) y el bombykal (-6.801).
     Además, se identicaron en el receptor los residuos de aminoácidos claves en la interacción con los ligandos. En ambos complejos estuvieron presentes 8 aminoácidos importantes, como Met91, Asn92, Thr213, Lys212, Val187, Phe159 y Cys155, aunque en bombykol estuvo presente Thr88 y en bombykal Thr217. 
     
-4. **¿Datos?**
+# 4. **¿Datos?**
 
-a) Bombykol
+## a) Bombykol
 |mode |   affinity | dist from| best mode|
 |     | (kcal/mol) | rmsd l.b.| rmsd u.b.|
 |-----+------------+----------+----------|
@@ -24,7 +24,7 @@ a) Bombykol
 |   8 |      -5.491|     3.282|     9.183|
 |   9 |       -5.12|     3.646|     9.646|
 
-b) Bombykal
+## b) Bombykal
 |mode |   affinity | dist from| best mode|
 |     | (kcal/mol) | rmsd l.b.| rmsd u.b.|
 |-----+------------+----------+----------|
@@ -38,6 +38,6 @@ b) Bombykal
 |   8 |      -6.169|     3.618|     9.135|
 |   9 |      -6.049|     1.863|     3.218|
 
-5. **Foto final de PyMOL**
+# 5. **Foto final de PyMOL**
 ![Acoplamiento de bombykol en BmorOR7](complejo_bombykol-1.png)
 ![Acoplamiento de bombykal en BmorOR7](complejo_bombykal-1.png)
