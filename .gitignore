@@ -234,3 +234,4 @@ __marimo__/
 # Entorno virtual
 venv/
 .venv/
+.Rproj.user
